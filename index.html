@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,7 +22,7 @@
       <form id="loginForm">
         <div class="form-group">
           <label for="studentName">Select Student</label>
-          <select id="studentName" required>
+          <!-- <select id="studentName" required>
             <option value="">Choose your name</option>
             <option value="Aarav Sharma">Aarav Sharma</option>
             <option value="Ananya Verma">Ananya Verma</option>
@@ -30,17 +30,61 @@
             <option value="Priya Singh">Priya Singh</option>
             <option value="Rahul Kumar">Rahul Kumar</option>
             <option value="Sneha Patel">Sneha Patel</option>
+          </select> -->
+
+          <select id="studentName" required>
+            <option value="">Select your name</option>
+            <option value="Aadish Biswas">Aadish Biswas</option>
+            <option value="Arav Gupta">Arav Gupta</option>
+            <option value="Abdul Ahad">Abdul Ahad</option>
+            <option value="Abhay Pratap">Abhay Pratap</option>
+            <option value="Abhay Sahani">Abhay Sahani</option>
+            <option value="Abhinav Gupta">Abhinav Gupta</option>
+            <option value="Abid Siddiqui">Abid Siddiqui</option>
+            <option value="Adil Khan">Adil Khan</option>
+            <option value="Aakriti Patel">Aakriti Patel</option>
+            <option value="Ananya Tripathi">Ananya Tripathi</option>
+            <option value="Aanchal Vishwakarma">Aanchal Vishwakarma</option>
+            <option value="Aniket Singh">Aniket Singh</option>
+            <option value="Ankit Yadav">Ankit Yadav</option>
+            <option value="Anshika Azad">Anshika Azad</option>
+            <option value="Anushka Gupta">Anushka Gupta</option>
+            <option value="Apurva Pandey">Apurva Pandey</option>
+            <option value="Aarav Yadav">Aarav Yadav</option>
+            <option value="Arnav Shukla">Arnav Shukla</option>
+            <option value="Arpita Singh">Arpita Singh</option>
+            <option value="Arya Prajapati">Arya Prajapati</option>
+            <option value="Ashutosh Chaudhary">Ashutosh Chaudhary</option>
+            <option value="Asmriti Jha">Asmriti Jha</option>
+            <option value="Aviral Singh">Aviral Singh</option>
+            <option value="Ayan Ansari">Ayan Ansari</option>
+            <option value="Dayashankar Gupt">Dayashankar Gupt</option>
+            <option value="Farhan Siddiqui">Farhan Siddiqui</option>
+            <option value="Harshit Patel">Harshit Patel</option>
+            <option value="Ishan Saxena">Ishan Saxena</option>
+            <option value="Ishita Pandey">Ishita Pandey</option>
+            <option value="Jhanvi Yadav">Jhanvi Yadav</option>
+            <option value="Komal Giri">Komal Giri</option>
+            <option value="Manyata chandra Yadav">Manyata chandra Yadav</option>
+            <option value="Abdal Ahmad">Abdal Ahmad</option>
+            <option value="Moni Yadav">Moni Yadav</option>
+            <option value="Palak">Palak</option>
+            <option value="Pranjal Yadav">Pranjal Yadav</option>
+            <option value="Pratyaksha Rai">Pratyaksha Rai</option>
+            <option value="Rajat Parveen">Rajat Parveen</option>
+            <option value="Ritika Gond">Ritika Gond</option>
+            <option value="Vineet Kumar Prajapati">Vineet Kumar Prajapati</option>
+
+            <!-- Section D Students -->
+            <option value="Arnav Srivastav">Arnav Srivastav</option>
+            <option value="Aryan Pratap Singh">Aryan Pratap Singh</option>
+            <option value="Utkarsh Mishra">Utkarsh Mishra</option>
           </select>
         </div>
 
         <div class="form-group">
           <label for="studentPassword">Password</label>
-          <input
-            type="password"
-            id="studentPassword"
-            placeholder="Enter password"
-            required
-          >
+          <input type="password" id="studentPassword" placeholder="Enter password" required>
         </div>
 
         <p id="loginError" class="login-error" hidden>
@@ -70,7 +114,7 @@
           <span>Smart Learning Hub</span>
         </a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
           ☰
         </button>
 
@@ -81,6 +125,7 @@
           <a href="#flashcards">Flashcards</a>
           <a href="#attendance">Attendance</a>
           <a href="#progress">Progress</a>
+          <a href="team.html">Our Team</a>
         </div>
 
         <div class="nav-actions">
@@ -200,12 +245,7 @@
           </div>
 
           <div class="search-box">
-            <input
-              type="search"
-              id="subjectSearch"
-              placeholder="Search subjects..."
-              aria-label="Search subjects"
-            >
+            <input type="search" id="subjectSearch" placeholder="Search subjects..." aria-label="Search subjects">
           </div>
 
           <div class="subjects-grid" id="subjectCards">
@@ -241,6 +281,26 @@
             <article class="subject-card">
               <div class="subject-icon">🌍</div>
               <h3>General Knowledge</h3>
+              <p>
+                Learn interesting facts about the world, history,
+                and geography.
+              </p>
+              <a href="#quiz" class="subject-link">Test Your Knowledge →</a>
+            </article>
+
+            <article class="subject-card">
+              <div class="subject-icon">🌍</div>
+              <h3>Hindi </h3>
+              <p>
+                Learn interesting facts about the world, history,
+                and geography.
+              </p>
+              <a href="#quiz" class="subject-link">Test Your Knowledge →</a>
+            </article>
+
+            <article class="subject-card">
+              <div class="subject-icon">🌍</div>
+              <h3>Computer</h3>
               <p>
                 Learn interesting facts about the world, history,
                 and geography.
@@ -293,6 +353,14 @@
 
                 <button type="button" class="quiz-subject-btn" data-subject="General Knowledge">
                   🌍 General Knowledge
+                </button>
+
+                <button class="quiz-subject-btn" data-subject="Hindi">
+                  📖 Hindi
+                </button>
+
+                <button class="quiz-subject-btn" data-subject="Computer">
+                  💻 Computer
                 </button>
               </div>
             </div>
@@ -613,9 +681,14 @@
         </div>
 
         <div class="footer-bottom">
-          <p>
+          <!-- <p>
             © <span id="currentYear"></span> Smart Learning Hub.
             Made for learning.
+          </p> -->
+
+          <p>
+            © <span id="currentYear"></span> Smart Learning Hub.
+            Made with ❤️ by our team.
           </p>
         </div>
 
@@ -628,4 +701,5 @@
   <script src="script.js"></script>
 
 </body>
+
 </html>

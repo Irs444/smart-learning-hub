@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team & Reviews | Smart Learning Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #6558e8;
+            --primary-light: #eeeaff;
+            --bg: #f7f8fc;
+            --card: #ffffff;
+            --text: #20243a;
+            --muted: #747991;
+            --border: #e8e9f1;
+            --star: #f5a623;
+            --shadow: 0 12px 35px rgba(35, 35, 70, 0.07);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1150px, 92%);
+            margin: auto;
+        }
+
+        /* NAVBAR */
+
+
+        /* =====================================
+   SMART LEARNING HUB NAVBAR
+===================================== */
+
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--card);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+        }
+
+        .navbar {
+            min-height: 78px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--text);
+            white-space: nowrap;
+        }
+
+        .logo-icon {
+            font-size: 25px;
+        }
+
+        .logo-highlight {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 23px;
+        }
+
+        .nav-links a {
+            position: relative;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--muted);
+            transition: 0.2s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+        }
+
+        .nav-links a.active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -9px;
+            width: 100%;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 5px;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        /* THEME BUTTON */
+
+        .theme-toggle {
+            width: 38px;
+            height: 38px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 17px;
+            display: grid;
+            place-items: center;
+            transition: 0.2s ease;
+        }
+
+        .theme-toggle:hover {
+            background: var(--primary-light);
+            border-color: var(--primary);
+        }
+
+        /* STUDENT PROFILE */
+
+        .student-profile {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text);
+            white-space: nowrap;
+        }
+
+        .profile-avatar {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: var(--primary-light);
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        /* LOGOUT BUTTON */
+
+        .logout-btn {
+            padding: 9px 15px;
+            border: 1px solid #f1b7b7;
+            background: transparent;
+            color: #dc4545;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        .logout-btn:hover {
+            background: #fff0f0;
+        }
+
+        /* MOBILE MENU BUTTON */
+
+        .menu-toggle {
+            display: none;
+            width: 38px;
+            height: 38px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--bg);
+            color: var(--text);
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        /* =====================================
+   DARK THEME
+===================================== */
+
+        body.dark-theme {
+            --bg: #10121c;
+            --card: #191c29;
+            --text: #f0f1f8;
+            --muted: #a0a4b8;
+            --border: #303448;
+            --primary: #9185ff;
+            --primary-light: #292640;
+            --shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        body.dark-theme .header {
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
+        }
+
+        body.dark-theme .hero {
+            background:
+                radial-gradient(circle at 50% 0%, #292448 0%, transparent 55%);
+        }
+
+        body.dark-theme .logout-btn:hover {
+            background: #382528;
+        }
+
+        body.dark-theme footer {
+            background: #090b12;
+        }
+
+        /* =====================================
+   RESPONSIVE NAVBAR
+===================================== */
+
+        @media (max-width: 1000px) {
+            .navbar {
+                flex-wrap: wrap;
+                padding-top: 12px;
+                padding-bottom: 12px;
+            }
+
+            .menu-toggle {
+                display: grid;
+                place-items: center;
+            }
+
+            .nav-links {
+                display: none;
+                order: 3;
+                flex-basis: 100%;
+                width: 100%;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0;
+                padding: 10px 0;
+                border-top: 1px solid var(--border);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                width: 100%;
+                padding: 12px 5px;
+            }
+
+            .nav-links a.active::after {
+                display: none;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .navbar {
+                gap: 10px;
+            }
+
+            .logo {
+                font-size: 15px;
+                gap: 5px;
+            }
+
+            .logo-icon {
+                font-size: 21px;
+            }
+
+            .nav-actions {
+                gap: 7px;
+            }
+
+            .student-profile {
+                gap: 5px;
+            }
+
+            .student-profile span {
+                max-width: 85px;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .profile-avatar {
+                width: 32px;
+                height: 32px;
+            }
+
+            .logout-btn {
+                padding: 7px 9px;
+                font-size: 11px;
+            }
+
+            .theme-toggle,
+            .menu-toggle {
+                width: 34px;
+                height: 34px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .student-profile span {
+                display: none;
+            }
+
+            .logout-btn {
+                padding: 7px;
+            }
+        }
+
+
+        /* HERO */
+
+        .hero {
+            text-align: center;
+            padding: 85px 15px 65px;
+            background:
+                radial-gradient(circle at 50% 0%, #dcd7ff 0%, transparent 55%);
+        }
+
+        .eyebrow {
+            display: inline-block;
+            background: var(--primary-light);
+            color: var(--primary);
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 17px;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        /* SECTION */
+
+        .section {
+            padding: 65px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 38px;
+        }
+
+        .section-heading h2 {
+            font-size: 30px;
+            font-weight: 800;
+            margin-bottom: 9px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* TEAM */
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .team-card {
+            background: var(--card);
+            padding: 30px 22px;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-7px);
+            border-color: #c7c0ff;
+        }
+
+        .leader-card {
+            grid-column: 1 / -1;
+            max-width: 420px;
+            width: 100%;
+            margin: 0 auto 12px;
+            border: 2px solid var(--primary);
+        }
+
+        .avatar {
+            width: 85px;
+            height: 85px;
+            margin: 0 auto 17px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: var(--primary-light);
+            color: var(--primary);
+            font-size: 29px;
+            font-weight: 800;
+        }
+
+        .leader-card .avatar {
+            width: 100px;
+            height: 100px;
+            font-size: 35px;
+        }
+
+        .team-card h3 {
+            font-size: 17px;
+            margin-bottom: 5px;
+        }
+
+        .team-card .role {
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .team-card p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* PROJECT INFO */
+
+        .project-info {
+            margin-top: 55px;
+            padding: 35px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #6558e8, #8278f5);
+            color: white;
+            text-align: center;
+        }
+
+        .project-info h3 {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .project-info p {
+            max-width: 720px;
+            margin: auto;
+            font-size: 14px;
+            color: #eeecff;
+        }
+
+        /* REVIEWS */
+
+        .review-layout {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 25px;
+            align-items: start;
+        }
+
+        .review-form,
+        .review-list {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+            box-shadow: var(--shadow);
+        }
+
+        .review-form h3,
+        .review-list h3 {
+            font-size: 19px;
+            margin-bottom: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 17px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 7px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            outline: none;
+            font-family: inherit;
+            font-size: 13px;
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 115px;
+        }
+
+        /* STAR RATING */
+
+        .star-rating {
+            display: flex;
+            gap: 8px;
+            margin-top: 5px;
+        }
+
+        .star-rating button {
+            background: none;
+            border: none;
+            font-size: 32px;
+            color: #d5d6df;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .star-rating button.active,
+        .star-rating button:hover {
+            color: var(--star);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 13px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 9px;
+            font-family: inherit;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .submit-btn:hover {
+            background: #5144d1;
+        }
+
+        .review-item {
+            padding: 17px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .review-item:last-child {
+            border-bottom: none;
+        }
+
+        .review-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 5px;
+        }
+
+        .review-name {
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .review-stars {
+            color: var(--star);
+            letter-spacing: 2px;
+        }
+
+        .review-date {
+            color: var(--muted);
+            font-size: 11px;
+            margin-bottom: 8px;
+        }
+
+        .review-text {
+            font-size: 13px;
+            color: var(--muted);
+            overflow-wrap: anywhere;
+        }
+
+        .empty-reviews {
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            padding: 35px 10px;
+        }
+
+        .rating-summary {
+            background: var(--primary-light);
+            padding: 16px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .rating-summary strong {
+            color: var(--primary);
+            font-size: 27px;
+        }
+
+        .rating-summary p {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            margin-top: 40px;
+            background: #20243a;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            font-size: 13px;
+        }
+
+        footer span {
+            color: #aaa2ff;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 800px) {
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .review-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .nav-links {
+                gap: 12px;
+                font-size: 12px;
+            }
+
+            .nav-links .back-btn {
+                padding: 8px 11px;
+            }
+
+            .logo {
+                font-size: 16px;
+            }
+
+            .hero {
+                padding: 60px 10px 45px;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .leader-card {
+                grid-column: auto;
+            }
+
+            .section {
+                padding: 45px 0;
+            }
+
+            .section-heading h2 {
+                font-size: 25px;
+            }
+
+            .review-form,
+            .review-list {
+                padding: 20px;
+            }
+
+            .project-info {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <!-- <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">Smart Learning Hub</a>
+
+      <nav class="nav-links">
+        <a href="#team">Our Team</a>
+        <a href="#reviews">Reviews</a>
+        <a href="index.html" class="back-btn">Back to Home</a>
+      </nav>
+    </div>
+  </header> -->
+
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="container navbar">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🎓</span>
+                <span>Smart <span class="logo-highlight">Learning</span> Hub</span>
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="index.html#subjects">Subjects</a>
+                <a href="index.html#quiz">Quiz</a>
+                <a href="#team" class="active">Our Team</a>
+                <a href="#reviews">Reviews</a>
+            </nav>
+
+            <!-- RIGHT SIDE ACTIONS -->
+            <div class="nav-actions">
+
+                <!-- THEME TOGGLE -->
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle theme"
+                    title="Toggle theme">
+                    🌙
+                </button>
+
+                <!-- LOGGED IN STUDENT -->
+                <div class="student-profile">
+                    <div class="profile-avatar" id="profileAvatar">S</div>
+                    <span id="loggedStudent">Student</span>
+                </div>
+
+                <!-- LOGOUT -->
+                <button type="button" class="logout-btn" id="logoutBtn">
+                    Logout
+                </button>
+
+                <!-- MOBILE MENU -->
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu"
+                    aria-label="Toggle navigation" aria-expanded="false">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <span class="eyebrow">THE PEOPLE BEHIND THE PROJECT</span>
+            <h1>Meet Our <span>Creative Team</span></h1>
+            <p>
+                A learning platform created with teamwork, creativity and a passion
+                for making education more interactive and enjoyable.
+            </p>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="section" id="team">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>Meet the Team</h2>
+                <p>The students who worked together to create Smart Learning Hub.</p>
+            </div>
+
+            <div class="team-grid">
+
+                <!-- LEADER -->
+                <div class="team-card leader-card">
+                    <div class="avatar">L</div>
+                    <h3>Abdul Ahad</h3>
+                    <div class="role">TEAM LEADER</div>
+                    <p>
+                        Led the team, coordinated project activities and guided
+                        the development of Smart Learning Hub.
+                    </p>
+                </div>
+
+                <!-- MEMBER 1 -->
+                <div class="team-card">
+                    <div class="avatar">M1</div>
+                    <h3>Arnav Srivastav</h3>
+                    <div class="role">TEAM MEMBER</div>
+                    <p>
+                        Contributed to the planning, research and development
+                        of the learning platform.
+                    </p>
+                </div>
+
+                <!-- MEMBER 2 -->
+                <div class="team-card">
+                    <div class="avatar">M2</div>
+                    <h3>Utkarsh Mishra</h3>
+                    <div class="role">TEAM MEMBER</div>
+                    <p>
+                        Helped prepare educational content and improve the
+                        student learning experience.
+                    </p>
+                </div>
+
+                <!-- MEMBER 3 -->
+                <div class="team-card">
+                    <div class="avatar">M3</div>
+                    <h3>Aryan Pratap Singh</h3>
+                    <div class="role">TEAM MEMBER</div>
+                    <p>
+                        Assisted with creative ideas, testing and project
+                        presentation.
+                    </p>
+                </div>
+
+                <!-- MEMBER 3 -->
+                <div class="team-card">
+                    <div class="avatar">M3</div>
+                    <h3>Anushka Gupta</h3>
+                    <div class="role">TEAM MEMBER</div>
+                    <p>
+                        Assisted with website design idea, testing and project
+                        presentation.
+                    </p>
+                </div>
+
+                <!-- Add more member cards here -->
+
+            </div>
+
+            <div class="project-info">
+                <h3>About Smart Learning Hub</h3>
+                <p>
+                    Smart Learning Hub is an educational website designed to help
+                    students learn through quizzes, flashcards, daily facts and
+                    interactive activities. Our goal is to make learning simple,
+                    interesting and accessible.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- REVIEW SECTION -->
+    <section class="section" id="reviews">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>Share Your Experience</h2>
+                <p>Your feedback helps us make Smart Learning Hub better.</p>
+            </div>
+
+            <div class="review-layout">
+
+                <!-- REVIEW FORM -->
+                <div class="review-form">
+                    <h3>Write a Review</h3>
+
+                    <form id="reviewForm">
+
+                        <div class="form-group">
+                            <label for="reviewName">Your Name</label>
+                            <input type="text" id="reviewName" placeholder="Enter your name" maxlength="50" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Your Rating</label>
+                            <div class="star-rating" id="starRating">
+                                <button type="button" data-value="1" aria-label="1 star">★</button>
+                                <button type="button" data-value="2" aria-label="2 stars">★</button>
+                                <button type="button" data-value="3" aria-label="3 stars">★</button>
+                                <button type="button" data-value="4" aria-label="4 stars">★</button>
+                                <button type="button" data-value="5" aria-label="5 stars">★</button>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reviewMessage">Your Review</label>
+                            <textarea id="reviewMessage" placeholder="Tell us what you think about our website..."
+                                maxlength="500" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Submit Review
+                        </button>
+
+                    </form>
+                </div>
+
+                <!-- DISPLAY REVIEWS -->
+                <div class="review-list">
+                    <h3>What Visitors Say</h3>
+
+                    <div class="rating-summary">
+                        <strong id="averageRating">0.0 ★</strong>
+                        <p id="totalReviews">No reviews yet</p>
+                    </div>
+
+                    <div id="reviewsContainer">
+                        <div class="empty-reviews">
+                            Be the first to share your experience!
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © <span id="year"></span> Smart Learning Hub.
+            Made with ❤️ by our team.
+        </p>
+    </footer>
+
+    <script>
+        // ==================================
+        // STAR RATING
+        // ==================================
+
+        let selectedRating = 0;
+
+        const stars = document.querySelectorAll(
+            "#starRating button"
+        );
+
+        stars.forEach((star) => {
+            star.addEventListener("click", () => {
+                selectedRating = Number(star.dataset.value);
+                updateStars();
+            });
+        });
+
+        function updateStars() {
+            stars.forEach((star) => {
+                const value = Number(star.dataset.value);
+
+                star.classList.toggle(
+                    "active",
+                    value <= selectedRating
+                );
+            });
+        }
+
+        // ==================================
+        // REVIEW STORAGE
+        // ==================================
+
+        const STORAGE_KEY = "smartHubWebsiteReviews";
+
+        function getReviews() {
+            try {
+                const data = JSON.parse(
+                    localStorage.getItem(STORAGE_KEY) || "[]"
+                );
+
+                return Array.isArray(data) ? data : [];
+            } catch (error) {
+                return [];
+            }
+        }
+
+        function saveReviews(reviews) {
+            try {
+                localStorage.setItem(
+                    STORAGE_KEY,
+                    JSON.stringify(reviews)
+                );
+                return true;
+            } catch (error) {
+                alert("Unable to save your review in this browser.");
+                return false;
+            }
+        }
+
+        // ==================================
+        // SUBMIT REVIEW
+        // ==================================
+
+        const reviewForm = document.getElementById("reviewForm");
+
+        reviewForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const name = document
+                .getElementById("reviewName")
+                .value.trim();
+
+            const message = document
+                .getElementById("reviewMessage")
+                .value.trim();
+
+            if (!selectedRating) {
+                alert("Please select a star rating.");
+                return;
+            }
+
+            if (!name || !message) {
+                alert("Please complete all fields.");
+                return;
+            }
+
+            const reviews = getReviews();
+
+            reviews.unshift({
+                name: name,
+                rating: selectedRating,
+                message: message,
+                date: new Date().toLocaleDateString()
+            });
+
+            if (!saveReviews(reviews)) return;
+
+            reviewForm.reset();
+
+            selectedRating = 0;
+            updateStars();
+
+            displayReviews();
+
+            alert("Thank you! Your review has been submitted.");
+        });
+
+        // ==================================
+        // DISPLAY REVIEWS
+        // ==================================
+
+        function displayReviews() {
+            const reviews = getReviews();
+
+            const container = document.getElementById(
+                "reviewsContainer"
+            );
+
+            const averageElement = document.getElementById(
+                "averageRating"
+            );
+
+            const totalElement = document.getElementById(
+                "totalReviews"
+            );
+
+            if (reviews.length === 0) {
+                container.innerHTML = `
+          <div class="empty-reviews">
+            Be the first to share your experience!
+          </div>
+        `;
+
+                averageElement.textContent = "0.0 ★";
+                totalElement.textContent = "No reviews yet";
+                return;
+            }
+
+            const totalRating = reviews.reduce(
+                (sum, review) => sum + review.rating,
+                0
+            );
+
+            const average = totalRating / reviews.length;
+
+            averageElement.textContent =
+                average.toFixed(1) + " ★";
+
+            totalElement.textContent =
+                reviews.length +
+                (reviews.length === 1 ? " review" : " reviews");
+
+            container.innerHTML = reviews.map((review) => {
+                const safeName = escapeHTML(review.name);
+                const safeMessage = escapeHTML(review.message);
+                const safeDate = escapeHTML(review.date);
+
+                return `
+          <div class="review-item">
+
+            <div class="review-top">
+              <span class="review-name">${safeName}</span>
+
+              <span class="review-stars">
+                ${"★".repeat(review.rating)}
+                ${"☆".repeat(5 - review.rating)}
+              </span>
+            </div>
+
+            <div class="review-date">${safeDate}</div>
+
+            <p class="review-text">${safeMessage}</p>
+
+          </div>
+        `;
+            }).join("");
+        }
+
+        // Prevent HTML injection in visitor reviews.
+        function escapeHTML(value) {
+            return String(value).replace(/[&<>"']/g, (character) => {
+                const entities = {
+                    "&": "&amp;",
+                    "<": "&lt;",
+                    ">": "&gt;",
+                    '"': "&quot;",
+                    "'": "&#39;"
+                };
+
+                return entities[character];
+            });
+        }
+
+        // ==================================
+        // FOOTER YEAR
+        // ==================================
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        // Load saved reviews
+        displayReviews();
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
