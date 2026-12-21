@@ -7,6 +7,7 @@
   <meta name="description" content="Smart Learning Hub - An interactive learning platform for students.">
   <title>Smart Learning Hub | Student Dashboard</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="games.css">
 </head>
 
 <body>
@@ -123,6 +124,7 @@
           <a href="#subjects">Subjects</a>
           <a href="#quiz">Quiz</a>
           <a href="#flashcards">Flashcards</a>
+          <a href="#games">Games</a>
           <a href="#attendance">Attendance</a>
           <a href="#progress">Progress</a>
           <a href="team.html">Our Team</a>
@@ -466,6 +468,151 @@
       </section>
 
 
+      <!-- ================= 2D LEARNING GAMES ================= -->
+      <section class="learning-games-section section" id="games">
+        <div class="container">
+
+          <div class="section-heading">
+            <span class="section-tag">PLAY AND LEARN</span>
+
+            <h2>2D Learning Games</h2>
+
+            <p>
+              Learning is more exciting with games!
+              Challenge your brain, improve your skills,
+              and have fun while learning.
+            </p>
+          </div>
+
+          <!-- GAME CARDS -->
+
+          <div class="games-grid">
+
+            <!-- MEMORY MATCH -->
+
+            <article class="game-card">
+
+              <div class="game-art memory-art">
+                <span>🧠</span>
+                <span>🎴</span>
+                <span>⭐</span>
+              </div>
+
+              <div class="game-card-content">
+
+                <span class="game-category">
+                  Memory Skills
+                </span>
+
+                <h3>Memory Match</h3>
+
+                <p>
+                  Flip the cards and find matching pairs
+                  to improve your memory and concentration.
+                </p>
+
+                <button type="button" class="game-play-btn" data-game="memory">
+                  ▶ Play Game
+                </button>
+
+              </div>
+
+            </article>
+
+
+            <!-- MATH BUBBLE POP -->
+
+            <article class="game-card">
+
+              <div class="game-art math-art">
+                <span>➕</span>
+                <span>🫧</span>
+                <span>✖️</span>
+              </div>
+
+              <div class="game-card-content">
+
+                <span class="game-category">
+                  Mathematics
+                </span>
+
+                <h3>Math Bubble Pop</h3>
+
+                <p>
+                  Solve mathematical challenges by popping
+                  the correct answer bubble.
+                </p>
+
+                <button type="button" class="game-play-btn" data-game="math">
+                  ▶ Play Game
+                </button>
+
+              </div>
+
+            </article>
+
+
+            <!-- WORD SCRAMBLE -->
+
+            <article class="game-card">
+
+              <div class="game-art word-art">
+                <span>🔤</span>
+                <span>📚</span>
+                <span>💡</span>
+              </div>
+
+              <div class="game-card-content">
+
+                <span class="game-category">
+                  English Skills
+                </span>
+
+                <h3>Word Scramble</h3>
+
+                <p>
+                  Unscramble mixed letters and discover
+                  new vocabulary through fun challenges.
+                </p>
+
+                <button type="button" class="game-play-btn" data-game="word">
+                  ▶ Play Game
+                </button>
+
+              </div>
+
+            </article>
+
+          </div>
+
+
+          <!-- ================= GAME PLAY AREA ================= -->
+
+          <div class="game-panel" id="gamePanel" hidden>
+
+            <div class="game-panel-header">
+
+              <h3 id="activeGameTitle">Game</h3>
+
+              <button type="button" class="game-close-btn" id="closeGame" aria-label="Close game">
+                ✕
+              </button>
+
+            </div>
+
+            <div id="gameArea"></div>
+
+            <p class="game-message" id="gameMessage" aria-live="polite"></p>
+
+            <button type="button" class="game-restart-btn" id="restartGame">
+              ↻ Restart Game
+            </button>
+
+          </div>
+
+        </div>
+      </section>
+
       <!-- ================= DAILY FACTS SECTION ================= -->
       <section class="facts-section section" id="facts">
         <div class="container">
@@ -675,6 +822,7 @@
           <div class="footer-links">
             <h3>Learning</h3>
             <a href="#flashcards">Flashcards</a>
+             <a href="#games">Learning Games</a>
             <a href="#facts">Daily Facts</a>
             <a href="#progress">My Progress</a>
           </div>
@@ -699,6 +847,7 @@
 
   <!-- JavaScript -->
   <script src="script.js"></script>
+  <script src="games.js"></script>
 
 </body>
 
