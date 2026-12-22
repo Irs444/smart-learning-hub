@@ -2,7 +2,7 @@
    SMART LEARNING HUB - GLOBAL STYLES
 ========================================= */
 
-:root {
+/* :root {
   --primary: #6558e8;
   --primary-dark: #5042d5;
   --secondary: #17b890;
@@ -26,6 +26,55 @@ body.dark-theme {
   --border: #36374e;
   --shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
   --card: #191c29;
+} */
+
+
+/* ==========================
+   DEFAULT GALAXY THEME
+========================== */
+
+:root {
+  /* Brand Colors */
+  --primary: #7655F5;
+  --primary-dark: #6041DB;
+  --secondary: #38D9F5;
+
+  /* Background Colors */
+  --background: #10182B;
+  --surface: #1C2942;
+  --surface-soft: #29264D;
+  --card: #1C2942;
+
+  /* Text Colors */
+  --text: #F4F3FF;
+  --muted: #A9B6D1;
+
+  /* Borders and Shadows */
+  --border: #354563;
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+  --radius: 18px;
+
+  /* Additional Accent Colors */
+  --accent: #FFC857;
+  --success: #2DD4A7;
+  --danger: #FF647C;
+  --info: #38D9F5;
+  --purple: #B49AFF;
+}
+
+/* ==========================
+   DARK THEME
+========================== */
+
+body.dark-theme {
+  --background: #141522;
+  --surface: #202235;
+  --surface-soft: #292944;
+  --text: #f3f3fa;
+  --muted: #a7a8bc;
+  --border: #36374e;
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+  --card: #191c29;
 }
 
 * {
@@ -39,12 +88,48 @@ html {
   scroll-padding-top: 90px;
 }
 
-body {
+/* body {
   font-family: "Segoe UI", Arial, sans-serif;
   background: var(--background);
   color: var(--text);
   line-height: 1.6;
   transition: background 0.3s ease, color 0.3s ease;
+} */
+
+body {
+  background-color: var(--background);
+
+  background-image:
+    radial-gradient(circle at 10% 10%,
+      rgba(118, 85, 245, 0.15),
+      transparent 35%),
+    radial-gradient(circle at 90% 80%,
+      rgba(56, 217, 245, 0.08),
+      transparent 35%);
+
+  color: var(--text);
+  min-height: 100vh;
+  transition: background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+body.dark-theme {
+  background-image: none;
+}
+
+.card {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: 0 8px 25px rgba(118, 85, 245, 0.25);
 }
 
 button,

@@ -12,7 +12,7 @@
         rel="stylesheet">
 
     <style>
-        :root {
+        /* :root {
             --primary: #6558e8;
             --primary-light: #eeeaff;
             --bg: #f7f8fc;
@@ -22,6 +22,42 @@
             --border: #e8e9f1;
             --star: #f5a623;
             --shadow: 0 12px 35px rgba(35, 35, 70, 0.07);
+        } */
+
+        :root {
+            --primary: #7655f5;
+            --primary-dark: #6041db;
+            --primary-light: #29264d;
+
+            --bg: #10182b;
+            --card: #1c2942;
+            --surface: #1c2942;
+
+            --text: #f4f3ff;
+            --muted: #a9b6d1;
+            --border: #354563;
+
+            --star: #ffc857;
+            --secondary: #38d9f5;
+            --success: #2dd4a7;
+            --danger: #ff647c;
+
+            --shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+        }
+
+        body.dark-theme {
+            --primary: #6558e8;
+            --primary-light: #292944;
+            --bg: #141522;
+            --card: #191c29;
+            --surface: #202235;
+            --text: #f3f3fa;
+            --muted: #a7a8bc;
+            --border: #36374e;
+            --star: #f5a623;
+            --shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+
+            background-image: none;
         }
 
         * {
@@ -30,11 +66,42 @@
             box-sizing: border-box;
         }
 
-        body {
+        /* body {
             font-family: 'Poppins', sans-serif;
             background: var(--bg);
             color: var(--text);
             line-height: 1.6;
+        } */
+
+        body {
+            background-color: var(--bg);
+            background-image:
+                radial-gradient(circle at 10% 10%,
+                    rgba(118, 85, 245, 0.15),
+                    transparent 35%),
+                radial-gradient(circle at 90% 80%,
+                    rgba(56, 217, 245, 0.08),
+                    transparent 35%);
+
+            color: var(--text);
+            min-height: 100vh;
+            transition: background-color 0.3s ease;
+        }
+
+        .team-card {
+            background: var(--card);
+            color: var(--text);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary);
+            box-shadow: 0 8px 25px rgba(118, 85, 245, 0.25);
         }
 
         a {
@@ -208,7 +275,7 @@
    DARK THEME
 ===================================== */
 
-        body.dark-theme {
+        /* body.dark-theme {
             --bg: #10121c;
             --card: #191c29;
             --text: #f0f1f8;
@@ -217,7 +284,7 @@
             --primary: #9185ff;
             --primary-light: #292640;
             --shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
-        }
+        } */
 
         body.dark-theme .header {
             box-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
@@ -340,7 +407,7 @@
             text-align: center;
             padding: 85px 15px 65px;
             background:
-                radial-gradient(circle at 50% 0%, #dcd7ff 0%, transparent 55%);
+                radial-gradient(circle at 50% 0%, var(--primary-light) 0%, transparent 55%);
         }
 
         .eyebrow {
