@@ -234,7 +234,7 @@
 
 
       <!-- ================= SUBJECT SECTION ================= -->
-      <section class="subjects-section section" id="subjects">
+      <!-- <section class="subjects-section section" id="subjects">
         <div class="container">
 
           <div class="section-heading">
@@ -317,11 +317,157 @@
           </p>
 
         </div>
+      </section> -->
+
+      <section class="subjects-section section" id="subjects">
+        <div class="container">
+
+          <div class="section-heading">
+            <span class="section-tag">EXPLORE AND DISCOVER</span>
+
+            <h2>Explore Your Subjects</h2>
+
+            <p>
+              Choose a subject and discover exciting topics
+              to improve your knowledge.
+            </p>
+          </div>
+
+          <!-- Subject Search -->
+          <div class="search-box">
+            <span class="search-icon">⌕</span>
+
+            <input type="search" id="subjectSearch" placeholder="Search your favourite subject..."
+              aria-label="Search subjects">
+          </div>
+
+          <!-- Subject Cards -->
+          <div class="subjects-grid" id="subjectCards">
+
+            <!-- Mathematics -->
+            <article class="subject-card math-card">
+              <div class="subject-icon">➗</div>
+
+              <h3>Mathematics</h3>
+
+              <p>
+                Discover numbers, calculations, geometry,
+                and exciting problem-solving challenges.
+              </p>
+
+              <a href="#quiz" class="subject-link">
+                Practice Mathematics →
+              </a>
+            </article>
+
+            <!-- Science -->
+            <article class="subject-card science-card">
+              <div class="subject-icon">🔬</div>
+
+              <h3>Science</h3>
+
+              <p>
+                Explore the fascinating world of living
+                things, matter, energy, and experiments.
+              </p>
+
+              <a href="#quiz" class="subject-link">
+                Explore Science →
+              </a>
+            </article>
+
+            <!-- English -->
+            <article class="subject-card english-card">
+              <div class="subject-icon">📚</div>
+
+              <h3>English</h3>
+
+              <p>
+                Improve your grammar, vocabulary,
+                comprehension, and language skills.
+              </p>
+
+              <a href="#quiz" class="subject-link">
+                Practice English →
+              </a>
+            </article>
+
+            <!-- General Knowledge -->
+            <article class="subject-card gk-card">
+              <div class="subject-icon">🌍</div>
+
+              <h3>General Knowledge</h3>
+
+              <p>
+                Discover amazing facts about the world,
+                history, geography, and discoveries.
+              </p>
+
+              <a href="#quiz" class="subject-link">
+                Test Your Knowledge →
+              </a>
+            </article>
+
+            <!-- Hindi -->
+            <article class="subject-card hindi-card">
+              <div class="subject-icon">🪔</div>
+
+              <h3>Hindi</h3>
+
+              <p>
+                Explore Hindi grammar, literature,
+                vocabulary, and the beauty of language.
+              </p>
+
+              <a href="#quiz" class="subject-link">
+                Practice Hindi →
+              </a>
+            </article>
+
+            <!-- Computer -->
+            <article class="subject-card computer-card">
+              <div class="subject-icon">💻</div>
+
+              <h3>Computer</h3>
+
+              <p>
+                Learn computer fundamentals, technology,
+                coding concepts, and digital skills.
+              </p>
+
+              <a href="#quiz" class="subject-link">
+                Explore Computer →
+              </a>
+            </article>
+
+          </div>
+
+          <!-- Empty Search State -->
+          <div id="emptySubjects" class="empty-message" hidden>
+            <div class="empty-subject-icon">🔍</div>
+
+            <h3>No Subjects Found</h3>
+
+            <p>
+              We couldn't find a matching subject.
+              Try searching for something different.
+            </p>
+
+            <!-- <button
+        type="button"
+        id="clearSubjectSearch"
+        class="clear-search-btn"
+      >
+        Clear Search
+      </button> -->
+          </div>
+
+        </div>
       </section>
 
 
       <!-- ================= QUIZ SECTION ================= -->
-      <section class="quiz-section section" id="quiz">
+      <!-- <section class="quiz-section section" id="quiz">
         <div class="container">
 
           <div class="section-heading">
@@ -335,7 +481,6 @@
 
           <div class="quiz-card">
 
-            <!-- Subject Selection -->
             <div id="subjectSelection" class="subject-selection">
               <h3>Choose a Subject</h3>
               <p>Select a subject to begin your quiz.</p>
@@ -367,7 +512,6 @@
               </div>
             </div>
 
-            <!-- Quiz Questions -->
             <div id="quizContent" hidden>
               <div class="quiz-header">
                 <span id="quizSubjectName">Mathematics</span>
@@ -381,7 +525,6 @@
               <h3 id="questionText">Question will appear here.</h3>
 
               <div id="answerOptions" class="answer-options">
-                <!-- JavaScript adds answer options here -->
               </div>
 
               <div class="quiz-controls">
@@ -395,7 +538,6 @@
               </div>
             </div>
 
-            <!-- Quiz Result -->
             <div id="quizResult" class="quiz-result" hidden>
               <div class="result-icon">🏆</div>
               <h3>Quiz Completed!</h3>
@@ -414,11 +556,122 @@
 
           </div>
         </div>
+      </section> -->
+
+      <section class="quiz-section section" id="quiz">
+        <div class="container">
+
+          <div class="section-heading quiz-heading">
+            <span class="section-tag">TEST YOUR KNOWLEDGE</span>
+            <h2>Interactive Quiz</h2>
+            <p>
+              Select your favourite subject and challenge yourself
+              with an interactive quiz.
+            </p>
+          </div>
+
+          <div class="quiz-card">
+
+            <!-- Subject Selection -->
+            <div id="subjectSelection" class="subject-selection">
+
+              <div class="quiz-selection-icon">🎯</div>
+
+              <h3>Choose a Subject</h3>
+              <p>Select a subject to begin your quiz.</p>
+
+              <div class="quiz-subject-buttons">
+
+                <button type="button" class="quiz-subject-btn quiz-math" data-subject="Mathematics">
+                  <span class="quiz-btn-icon">➗</span>
+                  <span>Mathematics</span>
+                </button>
+
+                <button type="button" class="quiz-subject-btn quiz-science" data-subject="Science">
+                  <span class="quiz-btn-icon">🔬</span>
+                  <span>Science</span>
+                </button>
+
+                <button type="button" class="quiz-subject-btn quiz-english" data-subject="English">
+                  <span class="quiz-btn-icon">📚</span>
+                  <span>English</span>
+                </button>
+
+                <button type="button" class="quiz-subject-btn quiz-gk" data-subject="General Knowledge">
+                  <span class="quiz-btn-icon">🌍</span>
+                  <span>General Knowledge</span>
+                </button>
+
+                <button type="button" class="quiz-subject-btn quiz-hindi" data-subject="Hindi">
+                  <span class="quiz-btn-icon">📖</span>
+                  <span>Hindi</span>
+                </button>
+
+                <button type="button" class="quiz-subject-btn quiz-computer" data-subject="Computer">
+                  <span class="quiz-btn-icon">💻</span>
+                  <span>Computer</span>
+                </button>
+
+              </div>
+            </div>
+
+            <!-- Quiz Questions -->
+            <div id="quizContent" hidden>
+
+              <div class="quiz-header">
+                <span id="quizSubjectName">Mathematics</span>
+                <span id="questionCounter">Question 1</span>
+              </div>
+
+              <div class="quiz-progress">
+                <div class="quiz-progress-bar" id="quizProgressBar"></div>
+              </div>
+
+              <h3 id="questionText">Question will appear here.</h3>
+
+              <div id="answerOptions" class="answer-options"></div>
+
+              <div class="quiz-controls">
+                <button type="button" id="nextQuestion" class="btn btn-primary" disabled>
+                  Next Question →
+                </button>
+
+                <button type="button" id="changeQuizSubject" class="btn btn-secondary">
+                  Change Subject
+                </button>
+              </div>
+
+            </div>
+
+            <!-- Quiz Result -->
+            <div id="quizResult" class="quiz-result" hidden>
+
+              <div class="result-icon">🏆</div>
+
+              <h3>Quiz Completed!</h3>
+
+              <p id="resultMessage">Great job!</p>
+
+              <div class="result-score">
+                <span>Your Score</span>
+                <h2 id="finalScore">0 / 0</h2>
+              </div>
+
+              <div>
+                <button type="button" id="restartQuiz" class="btn btn-primary">
+                  Try Another Quiz
+                </button>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
       </section>
 
 
       <!-- ================= FLASHCARDS SECTION ================= -->
-      <section class="flashcards-section section" id="flashcards">
+      <!-- <section class="flashcards-section section" id="flashcards">
         <div class="container">
 
           <div class="section-heading">
@@ -459,6 +712,83 @@
               </button>
             </div>
 
+            <p class="flashcard-counter" id="flashCounter">
+              Card 1 of 5
+            </p>
+
+          </div>
+        </div>
+      </section> -->
+
+      <section class="flashcards-section section" id="flashcards">
+        <div class="container">
+
+          <div class="section-heading flashcards-heading">
+            <span class="section-tag">LEARN AND REMEMBER</span>
+            <h2>Learning Flashcards</h2>
+            <p>
+              Improve your memory by flipping cards and discovering
+              interesting answers.
+            </p>
+          </div>
+
+          <div class="flashcard-wrapper">
+
+            <div class="flashcard" id="flashcardContent">
+
+              <div class="flashcard-inner">
+
+                <!-- Question Side -->
+                <div class="flashcard-front">
+
+                  <span class="flashcard-label">
+                    <span class="flashcard-dot"></span>
+                    QUESTION
+                  </span>
+
+                  <div class="flashcard-symbol">?</div>
+
+                  <h3 id="flashQuestion">
+                    What is the largest planet?
+                  </h3>
+
+                  <p>↻ Click the card to reveal the answer</p>
+
+                </div>
+
+                <!-- Answer Side -->
+                <div class="flashcard-back">
+
+                  <span class="flashcard-label">
+                    <span class="flashcard-dot"></span>
+                    ANSWER
+                  </span>
+
+                  <div class="flashcard-symbol">✓</div>
+
+                  <h3 id="flashAnswer">Jupiter</h3>
+
+                  <p>↻ Click to return to the question</p>
+
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="flashcard-controls">
+
+              <button type="button" id="flipCard" class="btn btn-secondary">
+                ↻ Flip Card
+              </button>
+
+              <button type="button" id="nextFlashcard" class="btn btn-primary">
+                Next Card →
+              </button>
+
+            </div>
+
+            <!-- Card Counter -->
             <p class="flashcard-counter" id="flashCounter">
               Card 1 of 5
             </p>
@@ -614,7 +944,7 @@
       </section>
 
       <!-- ================= DAILY FACTS SECTION ================= -->
-      <section class="facts-section section" id="facts">
+      <!-- <section class="facts-section section" id="facts">
         <div class="container">
 
           <div class="section-heading">
@@ -641,11 +971,64 @@
           </div>
 
         </div>
+      </section> -->
+
+      <section class="facts-section section" id="facts">
+        <div class="container">
+
+          <div class="section-heading facts-heading">
+            <span class="section-tag">DID YOU KNOW?</span>
+            <h2>Daily Knowledge Corner</h2>
+            <p>
+              Discover something new and interesting every day.
+            </p>
+          </div>
+
+          <div class="fact-card">
+
+            <!-- Decorative Background -->
+            <div class="fact-decoration fact-decoration-one"></div>
+            <div class="fact-decoration fact-decoration-two"></div>
+
+            <!-- Fact Icon -->
+            <div class="fact-icon-wrapper">
+              <div class="fact-icon" id="factIcon">💡</div>
+              <span class="fact-icon-glow"></span>
+            </div>
+
+            <!-- Fact Content -->
+            <div class="fact-content">
+
+              <div class="fact-label">
+                <span class="fact-live-dot"></span>
+                <span>INTERESTING FACT</span>
+              </div>
+
+              <h3 id="factText">
+                Honey never spoils and can remain edible for thousands of years.
+              </h3>
+
+              <div class="fact-bottom-line">
+                <span class="fact-sparkle">✦</span>
+                <span>Keep learning. Stay curious.</span>
+              </div>
+
+            </div>
+
+            <!-- Discover Button -->
+            <button type="button" id="newFact" class="btn btn-primary">
+              <span>Discover Another Fact</span>
+              <span class="fact-btn-arrow">→</span>
+            </button>
+
+          </div>
+
+        </div>
       </section>
 
 
       <!-- ================= ATTENDANCE SECTION ================= -->
-      <section class="attendance-section section" id="attendance">
+      <!-- <section class="attendance-section section" id="attendance">
         <div class="container">
 
           <div class="section-heading">
@@ -706,11 +1089,11 @@
 
           </div>
         </div>
-      </section>
+      </section> -->
 
 
       <!-- ================= PROGRESS SECTION ================= -->
-      <section class="progress-section section" id="progress">
+      <!-- <section class="progress-section section" id="progress">
         <div class="container">
 
           <div class="section-heading">
@@ -768,7 +1151,102 @@
 
           </div>
         </div>
+      </section> -->
+
+
+      <section class="progress-section section" id="progress">
+        <div class="container">
+
+          <div class="section-heading">
+            <span class="section-tag">YOUR LEARNING JOURNEY</span>
+            <h2>Track Your Progress</h2>
+            <p>
+              Every small achievement brings you closer to your goals.
+            </p>
+          </div>
+
+          <div class="progress-card">
+
+            <!-- Card Header -->
+            <div class="progress-header">
+              <div class="progress-title">
+                <span class="progress-eyebrow">PERFORMANCE OVERVIEW</span>
+                <h3>Your Learning Performance</h3>
+                <p>Keep practicing to improve your results.</p>
+              </div>
+
+              <div class="progress-badge">
+                <div class="progress-badge-glow"></div>
+                <span>🏆</span>
+              </div>
+            </div>
+
+            <!-- Quiz Average -->
+            <div class="progress-item">
+              <div class="progress-info">
+                <div class="progress-label">
+                  <span class="progress-icon score-icon">✦</span>
+                  <span>Quiz Average Score</span>
+                </div>
+                <strong id="averageScore">0%</strong>
+              </div>
+
+              <div class="progress-track">
+                <div class="progress-fill average-fill" id="averageProgress" style="width: 0%"></div>
+              </div>
+              <p class="progress-hint">Your overall quiz performance</p>
+            </div>
+
+            <!-- Learning Level -->
+            <div class="progress-item">
+              <div class="progress-info">
+                <div class="progress-label">
+                  <span class="progress-icon level-icon">◆</span>
+                  <span>Learning Level</span>
+                </div>
+                <strong id="learningLevel">Beginner</strong>
+              </div>
+
+              <div class="progress-track">
+                <div class="progress-fill level-fill" id="levelProgress" style="width: 10%"></div>
+              </div>
+              <p class="progress-hint">Your learning journey in action</p>
+            </div>
+
+            <!-- Statistics -->
+            <div class="progress-summary">
+
+              <div class="summary-item quiz-summary">
+                <div class="summary-icon">📝</div>
+                <div class="summary-content">
+                  <h3 id="progressQuizCount">0</h3>
+                  <p>Quizzes Completed</p>
+                </div>
+                <div class="summary-decoration"></div>
+              </div>
+
+              <div class="summary-item correct-summary">
+                <div class="summary-icon">🎯</div>
+                <div class="summary-content">
+                  <h3 id="progressCorrectCount">0</h3>
+                  <p>Correct Answers</p>
+                </div>
+                <div class="summary-decoration"></div>
+              </div>
+
+            </div>
+
+            <!-- Footer -->
+            <div class="progress-footer">
+              <span class="progress-footer-dot"></span>
+              <p>Keep learning. Keep growing. Keep shining!</p>
+              <span class="progress-footer-star">✦</span>
+            </div>
+
+          </div>
+        </div>
       </section>
+
 
 
       <!-- ================= MOTIVATION SECTION ================= -->
@@ -822,7 +1300,7 @@
           <div class="footer-links">
             <h3>Learning</h3>
             <a href="#flashcards">Flashcards</a>
-             <a href="#games">Learning Games</a>
+            <a href="#games">Learning Games</a>
             <a href="#facts">Daily Facts</a>
             <a href="#progress">My Progress</a>
           </div>
