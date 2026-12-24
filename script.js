@@ -63,7 +63,7 @@ function saveStudentData(type, data) {
    3. LOGIN
 ========================================= */
 
-const DEMO_PASSWORD = "student123";
+const DEMO_PASSWORD = "demo@2026";
 
 if (loginForm) {
     loginForm.addEventListener("submit", function (event) {

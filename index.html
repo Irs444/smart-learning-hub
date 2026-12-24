@@ -8,6 +8,8 @@
   <title>Smart Learning Hub | Student Dashboard</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="games.css">
+  <link rel="stylesheet" href="puzzle.css">
+  <link rel="stylesheet" href="drawing.css">
 </head>
 
 <body>
@@ -128,6 +130,8 @@
           <a href="#attendance">Attendance</a>
           <a href="#progress">Progress</a>
           <a href="team.html">Our Team</a>
+          <!-- <a href="#jigsawPuzzle">Jigsaw Puzzle</a>
+          <a href="#creativeWhiteboard">Creative Whiteboard</a> -->
         </div>
 
         <div class="nav-actions">
@@ -1248,9 +1252,160 @@
       </section>
 
 
+      <section class="section puzzle-section" id="jigsawPuzzle">
+        <div class="container">
+
+          <div class="section-heading">
+            <span class="feature-badge">🧩 Brain Training</span>
+            <h2>Jigsaw Puzzle</h2>
+            <p>Challenge your mind and complete the picture!</p>
+          </div>
+
+          <div class="puzzle-wrapper">
+
+            <div class="puzzle-toolbar">
+              <div class="puzzle-level">
+                <label for="puzzleDifficulty">Difficulty</label>
+                <select id="puzzleDifficulty">
+                  <option value="3">Easy · 3 × 3</option>
+                  <option value="4">Medium · 4 × 4</option>
+                  <option value="5">Hard · 5 × 5</option>
+                </select>
+              </div>
+
+              <div class="puzzle-upload">
+                <label for="puzzleImageUpload">
+                  📷 Upload Picture
+                </label>
+                <input type="file" id="puzzleImageUpload" accept="image/*">
+              </div>
+            </div>
+
+            <div class="puzzle-stats">
+              <div class="puzzle-stat">
+                <span>⏱️</span>
+                <div>
+                  <small>Time</small>
+                  <strong id="puzzleTimer">00:00</strong>
+                </div>
+              </div>
+
+              <div class="puzzle-stat">
+                <span>🔄</span>
+                <div>
+                  <small>Moves</small>
+                  <strong id="puzzleMoves">0</strong>
+                </div>
+              </div>
+
+              <div class="puzzle-stat">
+                <span>🧩</span>
+                <div>
+                  <small>Progress</small>
+                  <strong id="puzzleProgress">0%</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="puzzle-game-layout">
+
+              <div class="puzzle-board-area">
+                <div class="puzzle-board" id="puzzleBoard"></div>
+
+                <div class="puzzle-message" id="puzzleMessage">
+                  Select two pieces to swap their positions.
+                </div>
+
+                <div class="puzzle-actions">
+                  <button type="button" id="shufflePuzzle">
+                    🔀 Shuffle Puzzle
+                  </button>
+
+                  <button type="button" id="resetPuzzle">
+                    ↻ Restart
+                  </button>
+                </div>
+              </div>
+
+              <div class="puzzle-preview">
+                <h3>Original Picture</h3>
+                <div class="puzzle-preview-image" id="puzzlePreviewImage"></div>
+
+                <p>Use this image as your reference to complete
+                  the puzzle.</p>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+
+      <section class="section whiteboard-section" id="creativeWhiteboard">
+        <div class="container">
+
+          <div class="section-heading">
+            <span class="feature-badge">🎨 Creative Space</span>
+            <h2>Creative Whiteboard</h2>
+            <p>Think, draw, create and bring your ideas to life!</p>
+          </div>
+
+          <div class="whiteboard-wrapper">
+
+            <div class="whiteboard-toolbar">
+
+              <div class="whiteboard-tools">
+                <button type="button" class="tool-btn active" id="penTool" title="Pen">✏️</button>
+
+                <button type="button" class="tool-btn" id="eraserTool" title="Eraser">🧽</button>
+
+                <button type="button" class="tool-btn" id="undoDrawing" title="Undo">↶</button>
+
+                <button type="button" class="tool-btn" id="redoDrawing" title="Redo">↷</button>
+              </div>
+
+              <div class="whiteboard-colors">
+                <label for="penColor">Color</label>
+                <input type="color" id="penColor" value="#7655f5">
+              </div>
+
+              <div class="whiteboard-size">
+                <label for="brushSize">
+                  Brush Size <span id="brushSizeValue">5</span>px
+                </label>
+                <input type="range" id="brushSize" min="1" max="30" value="5">
+              </div>
+
+              <div class="whiteboard-actions">
+                <button type="button" id="clearBoard">
+                  🗑️ Clear
+                </button>
+
+                <button type="button" id="downloadBoard">
+                  ⬇️ Download
+                </button>
+              </div>
+
+            </div>
+
+            <div class="whiteboard-canvas-area">
+              <canvas id="drawingCanvas"></canvas>
+            </div>
+
+            <div class="whiteboard-footer">
+              <span>✦ Your creativity has no limits.</span>
+              <span>Draw using your mouse or touch screen.</span>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
 
       <!-- ================= MOTIVATION SECTION ================= -->
-      <section class="motivation-section section">
+      <!-- <section class="motivation-section section">
         <div class="container">
           <div class="motivation-card">
             <span class="motivation-icon">🚀</span>
@@ -1267,7 +1422,60 @@
             </a>
           </div>
         </div>
+      </section> -->
+
+
+      <section class="motivation-section section">
+        <div class="container">
+
+          <div class="motivation-card">
+
+            <!-- Decorative Background -->
+            <div class="motivation-orb orb-one"></div>
+            <div class="motivation-orb orb-two"></div>
+
+            <div class="motivation-ring ring-one"></div>
+            <div class="motivation-ring ring-two"></div>
+
+            <span class="motivation-star star-one">✦</span>
+            <span class="motivation-star star-two">✧</span>
+            <span class="motivation-star star-three">✦</span>
+            <span class="motivation-star star-four">✧</span>
+
+            <!-- Main Content -->
+            <div class="motivation-content">
+
+              <div class="motivation-icon-wrapper">
+                <div class="motivation-icon">🚀</div>
+              </div>
+
+              <span class="motivation-tag">
+                <span class="motivation-dot"></span>
+                KEEP EXPLORING
+              </span>
+
+              <h2>
+                Great Things Start With
+                <span>Learning!</span>
+              </h2>
+
+              <p>
+                Believe in yourself, stay curious, and never stop exploring.
+                Your future is built one lesson at a time.
+              </p>
+
+              <a href="#subjects" class="motivation-btn">
+                Continue Learning
+                <span class="motivation-btn-arrow">→</span>
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
       </section>
+
 
     </main>
 
@@ -1295,6 +1503,7 @@
             <a href="#subjects">Subjects</a>
             <a href="#quiz">Quiz</a>
             <a href="#attendance">Attendance</a>
+            <a href="#creativeWhiteboard">Creative Whiteboard</a>
           </div>
 
           <div class="footer-links">
@@ -1303,6 +1512,7 @@
             <a href="#games">Learning Games</a>
             <a href="#facts">Daily Facts</a>
             <a href="#progress">My Progress</a>
+            <a href="#jigsawPuzzle">Jigsaw Puzzle</a>
           </div>
         </div>
 
@@ -1326,6 +1536,9 @@
   <!-- JavaScript -->
   <script src="script.js"></script>
   <script src="games.js"></script>
+  <script src="puzzle.js"></script>
+  <script src="drawing.js"></script>
+
 
 </body>
 

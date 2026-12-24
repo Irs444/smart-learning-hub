@@ -11,6 +11,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
     <style>
         /* :root {
             --primary: #6558e8;
@@ -441,7 +443,7 @@
 
         /* SECTION */
 
-        .section {
+        /* .section {
             padding: 65px 0;
         }
 
@@ -460,8 +462,6 @@
             color: var(--muted);
             font-size: 14px;
         }
-
-        /* TEAM */
 
         .team-grid {
             display: grid;
@@ -528,8 +528,6 @@
             font-size: 13px;
         }
 
-        /* PROJECT INFO */
-
         .project-info {
             margin-top: 55px;
             padding: 35px;
@@ -549,165 +547,1112 @@
             margin: auto;
             font-size: 14px;
             color: #eeecff;
+        } */
+
+
+        /* =====================================
+   PREMIUM TEAM SECTION
+===================================== */
+
+        .team-section {
+            position: relative;
+            overflow: hidden;
+            color: #F4F3FF;
+
+            background:
+                radial-gradient(ellipse at 5% 20%,
+                    rgba(118, 85, 245, 0.17),
+                    transparent 40%),
+                radial-gradient(ellipse at 95% 65%,
+                    rgba(56, 217, 245, 0.10),
+                    transparent 35%),
+                #10182B;
         }
+
+        .team-section .section-heading h2 {
+            color: #F4F3FF;
+            font-size: clamp(30px, 4vw, 44px);
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .team-section .section-heading p {
+            color: #B8B9D2;
+        }
+
+        .team-section .section-tag {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: #A78BFA;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        /* =====================================
+   TEAM GRID
+===================================== */
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        /* =====================================
+   MEMBER CARD
+===================================== */
+
+        .section {
+            padding: 65px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 38px;
+        }
+
+        .section-heading h2 {
+            font-size: 30px;
+            font-weight: 800;
+            margin-bottom: 9px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .team-card {
+            --member-color: #A78BFA;
+            --member-rgb: 167, 139, 250;
+
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+
+            padding: 30px 20px;
+            text-align: center;
+
+            border: 1px solid rgba(var(--member-rgb), 0.22);
+            border-radius: 23px;
+
+            background:
+                radial-gradient(circle at 50% 0%,
+                    rgba(var(--member-rgb), 0.16),
+                    transparent 55%),
+                linear-gradient(145deg,
+                    #29264D,
+                    #1C2942 65%,
+                    #141F36);
+
+            box-shadow:
+                0 12px 35px rgba(0, 0, 0, 0.18),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+            transition:
+                transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+        }
+
+        /* Glowing top border */
+
+        .team-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 15%;
+            width: 70%;
+            height: 2px;
+
+            background: linear-gradient(90deg,
+                    transparent,
+                    var(--member-color),
+                    transparent);
+
+            opacity: 0.8;
+        }
+
+        /* Background glow */
+
+        .team-card::after {
+            content: "";
+            position: absolute;
+            right: -50px;
+            bottom: -70px;
+
+            width: 150px;
+            height: 150px;
+
+            border-radius: 50%;
+            background: rgba(var(--member-rgb), 0.12);
+            filter: blur(35px);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .team-card:hover {
+            transform: translateY(-8px);
+
+            border-color: rgba(var(--member-rgb), 0.55);
+
+            box-shadow:
+                0 20px 40px rgba(0, 0, 0, 0.25),
+                0 0 25px rgba(var(--member-rgb), 0.12);
+        }
+
+        /* =====================================
+   UNIQUE MEMBER COLORS
+===================================== */
+
+        .member-purple {
+            --member-color: #B9A5FF;
+            --member-rgb: 185, 165, 255;
+        }
+
+        .member-cyan {
+            --member-color: #38D9F5;
+            --member-rgb: 56, 217, 245;
+        }
+
+        .member-orange {
+            --member-color: #FFB86B;
+            --member-rgb: 255, 184, 107;
+        }
+
+        .member-pink {
+            --member-color: #F49BDA;
+            --member-rgb: 244, 155, 218;
+        }
+
+        /* =====================================
+   AVATAR
+===================================== */
+
+        .team-card .avatar {
+            position: relative;
+
+            width: 80px;
+            height: 80px;
+
+            display: grid;
+            place-items: center;
+
+            margin: 0 auto 20px;
+            border-radius: 50%;
+
+            background: linear-gradient(145deg,
+                    rgba(var(--member-rgb), 0.3),
+                    rgba(var(--member-rgb), 0.07));
+
+            border: 2px solid rgba(var(--member-rgb), 0.5);
+
+            color: var(--member-color);
+            font-size: 27px;
+            font-weight: 800;
+
+            box-shadow:
+                0 0 0 6px rgba(var(--member-rgb), 0.06),
+                0 0 25px rgba(var(--member-rgb), 0.2);
+
+            transition: transform 0.35s ease;
+        }
+
+        .team-card:hover .avatar {
+            transform: scale(1.08);
+        }
+
+        /* =====================================
+   MEMBER DETAILS
+===================================== */
+
+        .team-card h3 {
+            margin: 0 0 10px;
+            color: #F4F3FF;
+            font-size: 18px;
+            font-weight: 750;
+            line-height: 1.4;
+        }
+
+        .team-card .role {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 6px 12px;
+            border-radius: 50px;
+
+            background: rgba(var(--member-rgb), 0.1);
+            border: 1px solid rgba(var(--member-rgb), 0.2);
+
+            color: var(--member-color);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .team-divider {
+            width: 45px;
+            height: 2px;
+            margin: 18px auto;
+
+            background: linear-gradient(90deg,
+                    transparent,
+                    var(--member-color),
+                    transparent);
+        }
+
+        .team-card p {
+            margin: 0;
+            color: #B8B9D2;
+            font-size: 13px;
+            line-height: 1.75;
+        }
+
+        /* =====================================
+   FEATURED TEAM LEADER
+===================================== */
+
+        .team-card.leader-card {
+            --member-color: #FFD477;
+            --member-rgb: 255, 212, 119;
+
+            grid-column: 1 / -1;
+
+            width: 100%;
+            max-width: 520px;
+            margin: 0 auto 14px;
+
+            padding: 35px 28px;
+
+            border: 1px solid rgba(255, 212, 119, 0.4);
+
+            background:
+                radial-gradient(ellipse at 50% 0%,
+                    rgba(255, 190, 70, 0.18),
+                    transparent 55%),
+                linear-gradient(145deg,
+                    #302A42,
+                    #1C2942 60%,
+                    #141F36);
+
+            box-shadow:
+                0 15px 45px rgba(0, 0, 0, 0.22),
+                0 0 30px rgba(255, 190, 70, 0.08);
+        }
+
+        .leader-card::before {
+            height: 3px;
+        }
+
+        .leader-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+
+            margin-bottom: 22px;
+            padding: 8px 16px;
+
+            border: 1px solid rgba(255, 212, 119, 0.3);
+            border-radius: 50px;
+
+            background: rgba(255, 190, 70, 0.1);
+
+            color: #FFD477;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+        }
+
+        .leader-card .avatar {
+            width: 100px;
+            height: 100px;
+            font-size: 36px;
+
+            box-shadow:
+                0 0 0 7px rgba(255, 212, 119, 0.07),
+                0 0 35px rgba(255, 190, 70, 0.2);
+        }
+
+        .leader-card h3 {
+            font-size: 24px;
+        }
+
+        .leader-card .role {
+            text-transform: uppercase;
+        }
+
+        .leader-card p {
+            max-width: 390px;
+            margin: 0 auto;
+        }
+
+        /* =====================================
+   ABOUT PROJECT CARD
+===================================== */
+
+        .team-section .project-info {
+            position: relative;
+            overflow: hidden;
+
+            display: flex;
+            align-items: center;
+            gap: 25px;
+
+            margin-top: 35px;
+            padding: 30px;
+
+            border: 1px solid rgba(56, 217, 245, 0.22);
+            border-radius: 23px;
+
+            background:
+                radial-gradient(circle at 0% 50%,
+                    rgba(56, 217, 245, 0.12),
+                    transparent 45%),
+                linear-gradient(135deg,
+                    #1C2942,
+                    #29264D);
+
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+        }
+
+        .project-info::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 2px;
+
+            background: linear-gradient(90deg,
+                    #38D9F5,
+                    #7655F5,
+                    transparent);
+        }
+
+        .project-icon {
+            width: 75px;
+            height: 75px;
+            flex-shrink: 0;
+
+            display: grid;
+            place-items: center;
+
+            border-radius: 20px;
+            border: 1px solid rgba(56, 217, 245, 0.25);
+
+            background: rgba(56, 217, 245, 0.09);
+
+            font-size: 34px;
+
+            box-shadow: 0 0 25px rgba(56, 217, 245, 0.1);
+        }
+
+        .project-tag {
+            display: inline-block;
+            margin-bottom: 7px;
+
+            color: #38D9F5;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .project-content h3 {
+            margin: 0 0 10px;
+            color: #F4F3FF;
+            font-size: 22px;
+            font-weight: 800;
+        }
+
+        .project-content p {
+            margin: 0;
+            color: #B8B9D2;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* =====================================
+   SAME BACKGROUND IN BOTH THEMES
+===================================== */
+
+        body:not(.dark-theme) .team-section {
+            background:
+                radial-gradient(ellipse at 5% 20%,
+                    rgba(118, 85, 245, 0.17),
+                    transparent 40%),
+                radial-gradient(ellipse at 95% 65%,
+                    rgba(56, 217, 245, 0.10),
+                    transparent 35%),
+                #10182B;
+        }
+
+        /* =====================================
+   TABLET
+===================================== */
+
+        @media (max-width: 1024px) {
+
+            .team-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 18px;
+            }
+
+            .team-card.leader-card {
+                max-width: 500px;
+            }
+
+        }
+
+        /* =====================================
+   MOBILE
+===================================== */
+
+        @media (max-width: 600px) {
+
+            .team-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .team-card {
+                padding: 25px 20px;
+                border-radius: 19px;
+            }
+
+            .team-card.leader-card {
+                padding: 28px 20px;
+                margin-bottom: 5px;
+            }
+
+            .team-card .avatar {
+                width: 70px;
+                height: 70px;
+                font-size: 24px;
+            }
+
+            .leader-card .avatar {
+                width: 85px;
+                height: 85px;
+                font-size: 30px;
+            }
+
+            .team-section .project-info {
+                flex-direction: column;
+                text-align: center;
+                gap: 16px;
+                padding: 24px 18px;
+            }
+
+            .project-content h3 {
+                font-size: 19px;
+            }
+
+            .project-content p {
+                font-size: 13px;
+            }
+
+        }
+
+        /* =====================================
+   REDUCED MOTION
+===================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .team-card,
+            .team-card .avatar {
+                transition: none;
+            }
+
+            .team-card:hover,
+            .team-card:hover .avatar {
+                transform: none;
+            }
+
+        }
+
 
         /* REVIEWS */
 
+        /* =========================
+   REVIEWS SECTION
+========================= */
+
+        .reviews-section {
+            position: relative;
+            overflow: hidden;
+            padding: 80px 0;
+            isolation: isolate;
+
+            background:
+                radial-gradient(circle at 5% 15%,
+                    rgba(118, 85, 245, 0.22),
+                    transparent 35%),
+                radial-gradient(circle at 95% 85%,
+                    rgba(56, 217, 245, 0.12),
+                    transparent 35%),
+                #10182b;
+
+            color: #f4f3ff;
+        }
+
+        /* Same background in both themes */
+
+        .reviews-section,
+        .dark-theme .reviews-section {
+            color: #f4f3ff;
+        }
+
+        .reviews-heading {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 45px;
+        }
+
+        .reviews-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+
+            padding: 9px 18px;
+            border-radius: 50px;
+
+            background: rgba(118, 85, 245, 0.14);
+            border: 1px solid rgba(118, 85, 245, 0.4);
+
+            color: #b9aaff;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .reviews-heading h2 {
+            margin: 18px 0 12px;
+            font-size: clamp(30px, 4vw, 48px);
+            font-weight: 800;
+            color: #f4f3ff;
+        }
+
+        .reviews-heading h2 span {
+            background: linear-gradient(90deg,
+                    #a58aff,
+                    #38d9f5);
+
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .reviews-heading p {
+            color: #a9b4cf;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* =========================
+   REVIEW LAYOUT
+========================= */
+
         .review-layout {
             display: grid;
-            grid-template-columns: 0.85fr 1.15fr;
-            gap: 25px;
-            align-items: start;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 26px;
+            align-items: stretch;
         }
 
         .review-form,
         .review-list {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 18px;
-            padding: 28px;
-            box-shadow: var(--shadow);
+            position: relative;
+            min-width: 0;
+            padding: 30px;
+
+            background: linear-gradient(145deg,
+                    rgba(41, 38, 77, 0.85),
+                    rgba(28, 41, 66, 0.9));
+
+            border: 1px solid rgba(160, 145, 255, 0.2);
+            border-radius: 24px;
+
+            box-shadow:
+                0 15px 40px rgba(0, 0, 0, 0.18),
+                inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+            backdrop-filter: blur(16px);
+            transition: border-color 0.3s ease;
         }
 
-        .review-form h3,
-        .review-list h3 {
-            font-size: 19px;
-            margin-bottom: 18px;
+        .review-form:hover,
+        .review-list:hover {
+            border-color: rgba(160, 145, 255, 0.4);
         }
 
-        .form-group {
-            margin-bottom: 17px;
+        /* =========================
+   REVIEW FORM
+========================= */
+
+.review-form .form-group {
+    margin-bottom: 21px;
+}
+
+.review-form .form-group label {
+    display: block;
+    color: #e3e4f5;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.review-form .form-group input,
+.review-form .form-group textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 14px 16px;
+
+    background: rgba(16, 24, 43, 0.75);
+    border: 1px solid rgba(160, 145, 255, 0.2);
+    border-radius: 12px;
+
+    color: #f4f3ff;
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.review-form input::placeholder,
+.review-form textarea::placeholder {
+    color: #8591ad;
+}
+
+.review-form .form-group input:focus,
+.review-form .form-group textarea:focus {
+    border-color: #967cff;
+
+    box-shadow:
+        0 0 0 3px rgba(118, 85, 245, 0.15),
+        0 0 18px rgba(118, 85, 245, 0.1);
+}
+
+.review-form .form-group textarea {
+    min-height: 135px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+        /* Card Heading */
+
+        .review-card-heading {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            padding-bottom: 22px;
+            margin-bottom: 24px;
+
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
-        .form-group label {
-            display: block;
+        .review-heading-icon {
+            width: 52px;
+            height: 52px;
+            flex-shrink: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 16px;
+
+            background: linear-gradient(135deg,
+                    #7655f5,
+                    #a16bff);
+
+            color: white;
+            font-size: 21px;
+
+            box-shadow: 0 6px 20px rgba(118, 85, 245, 0.3);
+        }
+
+        .review-heading-icon.cyan-icon {
+            background: linear-gradient(135deg,
+                    #087f9e,
+                    #38d9f5);
+
+            box-shadow: 0 6px 20px rgba(56, 217, 245, 0.2);
+        }
+
+        .review-card-heading h3 {
+            color: #f4f3ff;
+            font-size: 21px;
+            font-weight: 700;
+            margin: 0 0 4px;
+        }
+
+        .review-card-heading p {
+            color: #a9b4cf;
             font-size: 13px;
-            font-weight: 600;
-            margin-bottom: 7px;
+            margin: 0;
         }
 
-        .form-group input,
-        .form-group textarea {
-            width: 100%;
-            padding: 13px;
-            border: 1px solid var(--border);
-            border-radius: 9px;
-            outline: none;
-            font-family: inherit;
-            font-size: 13px;
-            background: var(--bg);
-            color: var(--text);
-        }
 
-        .form-group input:focus,
-        .form-group textarea:focus {
-            border-color: var(--primary);
-        }
+        /* =========================
+   STAR RATING
+========================= */
 
-        .form-group textarea {
-            resize: vertical;
-            min-height: 115px;
-        }
+        .rating-box {
+            padding: 15px 18px;
 
-        /* STAR RATING */
+            background: rgba(16, 24, 43, 0.65);
+            border: 1px solid rgba(160, 145, 255, 0.2);
+            border-radius: 14px;
+        }
 
         .star-rating {
             display: flex;
-            gap: 8px;
-            margin-top: 5px;
+            align-items: center;
+            gap: 9px;
         }
 
         .star-rating button {
+            padding: 0;
             background: none;
             border: none;
-            font-size: 32px;
-            color: #d5d6df;
+
+            color: #59627b;
+            font-size: 35px;
+            line-height: 1;
+
             cursor: pointer;
-            transition: 0.2s;
+
+            transition:
+                color 0.2s ease,
+                transform 0.2s ease,
+                filter 0.2s ease;
         }
 
         .star-rating button.active,
         .star-rating button:hover {
-            color: var(--star);
+            color: #ffc857;
+
+            filter: drop-shadow(0 0 7px rgba(255, 200, 87, 0.45));
+
+            transform: scale(1.12);
         }
 
-        .submit-btn {
+        .rating-box small {
+            display: block;
+            margin-top: 8px;
+            color: #a9b4cf;
+            font-size: 12px;
+        }
+
+        /* =========================
+   SUBMIT BUTTON
+========================= */
+
+        .review-form .submit-btn {
+            position: relative;
+            overflow: hidden;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+
             width: 100%;
-            padding: 13px;
-            background: var(--primary);
-            color: white;
+            padding: 15px 20px;
+
+            background: linear-gradient(110deg,
+                    #7655f5,
+                    #8e65fa,
+                    #5278f7);
+
+            color: #ffffff;
             border: none;
-            border-radius: 9px;
+            border-radius: 13px;
+
             font-family: inherit;
+            font-size: 15px;
             font-weight: 700;
+
             cursor: pointer;
-            transition: 0.2s;
+
+            box-shadow: 0 8px 22px rgba(118, 85, 245, 0.3);
+            transition: all 0.3s ease;
         }
 
-        .submit-btn:hover {
-            background: #5144d1;
+        .review-form .submit-btn:hover {
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 12px 28px rgba(118, 85, 245, 0.45);
+        }
+
+        .review-form .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .review-form .submit-btn::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+
+            width: 60%;
+            height: 100%;
+
+            background: linear-gradient(90deg,
+                    transparent,
+                    rgba(255, 255, 255, 0.2),
+                    transparent);
+
+            transform: skewX(-20deg);
+            transition: left 0.6s ease;
+        }
+
+        .review-form .submit-btn:hover::after {
+            left: 150%;
+        }
+
+        /* =========================
+   RATING SUMMARY
+========================= */
+
+        .rating-summary {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+
+            padding: 20px;
+            margin-bottom: 22px;
+
+            background: linear-gradient(110deg,
+                    rgba(118, 85, 245, 0.22),
+                    rgba(56, 217, 245, 0.08));
+
+            border: 1px solid rgba(150, 124, 255, 0.3);
+            border-radius: 17px;
+        }
+
+        .rating-summary-icon {
+            width: 58px;
+            height: 58px;
+            flex-shrink: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: rgba(255, 200, 87, 0.12);
+            border: 1px solid rgba(255, 200, 87, 0.25);
+            border-radius: 16px;
+
+            color: #ffc857;
+            font-size: 26px;
+        }
+
+        .rating-summary strong {
+            display: block;
+            color: #ffc857;
+            font-size: 30px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .rating-summary p {
+            margin: 5px 0 0;
+            color: #b9c2d9;
+            font-size: 13px;
+        }
+
+        /* =========================
+   VISITOR REVIEWS
+========================= */
+
+        #reviewsContainer {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+
+            max-height: 500px;
+            overflow-y: auto;
         }
 
         .review-item {
-            padding: 17px 0;
-            border-bottom: 1px solid var(--border);
+            padding: 18px;
+
+            background: rgba(16, 24, 43, 0.55);
+            border: 1px solid rgba(160, 145, 255, 0.16);
+            border-radius: 15px;
+
+            transition:
+                border-color 0.3s ease,
+                transform 0.3s ease;
         }
 
-        .review-item:last-child {
-            border-bottom: none;
+        .review-item:hover {
+            border-color: rgba(118, 85, 245, 0.55);
+            transform: translateY(-2px);
         }
 
         .review-top {
             display: flex;
             justify-content: space-between;
-            gap: 12px;
-            margin-bottom: 5px;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 8px;
         }
 
         .review-name {
-            font-size: 14px;
+            color: #f4f3ff;
+            font-size: 15px;
             font-weight: 700;
         }
 
         .review-stars {
-            color: var(--star);
+            color: #ffc857;
+            font-size: 17px;
             letter-spacing: 2px;
         }
 
         .review-date {
-            color: var(--muted);
-            font-size: 11px;
-            margin-bottom: 8px;
+            color: #8591ad;
+            font-size: 12px;
+            margin-bottom: 9px;
         }
 
         .review-text {
-            font-size: 13px;
-            color: var(--muted);
+            color: #c4cce0;
+            font-size: 14px;
+            line-height: 1.7;
             overflow-wrap: anywhere;
+            margin: 0;
         }
+
+        /* =========================
+   EMPTY REVIEW STATE
+========================= */
 
         .empty-reviews {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            min-height: 240px;
+            padding: 30px 15px;
+
             text-align: center;
-            color: var(--muted);
+
+            background: rgba(16, 24, 43, 0.35);
+            border: 1px dashed rgba(160, 145, 255, 0.3);
+            border-radius: 18px;
+        }
+
+        .empty-review-icon {
+            width: 72px;
+            height: 72px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: linear-gradient(135deg,
+                    rgba(118, 85, 245, 0.25),
+                    rgba(56, 217, 245, 0.12));
+
+            border: 1px solid rgba(160, 145, 255, 0.25);
+            border-radius: 23px;
+
+            color: #b9aaff;
+            font-size: 30px;
+
+            margin-bottom: 16px;
+        }
+
+        .empty-reviews h4 {
+            color: #f4f3ff;
+            font-size: 18px;
+            margin: 0 0 7px;
+        }
+
+        .empty-reviews p {
+            color: #a9b4cf;
             font-size: 13px;
-            padding: 35px 10px;
+            margin: 0;
+            line-height: 1.6;
         }
 
-        .rating-summary {
-            background: var(--primary-light);
-            padding: 16px;
-            border-radius: 12px;
-            margin-bottom: 20px;
+        /* =========================
+   TABLET & MOBILE
+========================= */
+
+        @media (max-width: 900px) {
+
+            .review-layout {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .reviews-section {
+                padding: 60px 0;
+            }
         }
 
-        .rating-summary strong {
-            color: var(--primary);
-            font-size: 27px;
-        }
+        @media (max-width: 600px) {
 
-        .rating-summary p {
-            color: var(--muted);
-            font-size: 12px;
+            .reviews-section {
+                padding: 45px 0;
+            }
+
+            .reviews-heading {
+                margin-bottom: 28px;
+            }
+
+            .reviews-heading h2 {
+                font-size: 30px;
+            }
+
+            .reviews-heading p {
+                font-size: 14px;
+            }
+
+            .review-form,
+            .review-list {
+                padding: 20px;
+                border-radius: 18px;
+            }
+
+            .review-card-heading {
+                gap: 12px;
+            }
+
+            .review-heading-icon {
+                width: 44px;
+                height: 44px;
+                font-size: 18px;
+            }
+
+            .review-card-heading h3 {
+                font-size: 18px;
+            }
+
+            .star-rating button {
+                font-size: 31px;
+            }
+
+            .rating-summary {
+                padding: 15px;
+            }
+
+            .empty-reviews {
+                min-height: 190px;
+            }
         }
 
         /* FOOTER */
@@ -863,7 +1808,7 @@
     </section>
 
     <!-- TEAM SECTION -->
-    <section class="section" id="team">
+    <!-- <section class="section" id="team">
         <div class="container">
 
             <div class="section-heading">
@@ -873,7 +1818,6 @@
 
             <div class="team-grid">
 
-                <!-- LEADER -->
                 <div class="team-card leader-card">
                     <div class="avatar">L</div>
                     <h3>Abdul Ahad</h3>
@@ -884,7 +1828,6 @@
                     </p>
                 </div>
 
-                <!-- MEMBER 1 -->
                 <div class="team-card">
                     <div class="avatar">M1</div>
                     <h3>Arnav Srivastav</h3>
@@ -895,7 +1838,6 @@
                     </p>
                 </div>
 
-                <!-- MEMBER 2 -->
                 <div class="team-card">
                     <div class="avatar">M2</div>
                     <h3>Utkarsh Mishra</h3>
@@ -906,7 +1848,6 @@
                     </p>
                 </div>
 
-                <!-- MEMBER 3 -->
                 <div class="team-card">
                     <div class="avatar">M3</div>
                     <h3>Aryan Pratap Singh</h3>
@@ -917,7 +1858,6 @@
                     </p>
                 </div>
 
-                <!-- MEMBER 3 -->
                 <div class="team-card">
                     <div class="avatar">M3</div>
                     <h3>Anushka Gupta</h3>
@@ -927,9 +1867,6 @@
                         presentation.
                     </p>
                 </div>
-
-                <!-- Add more member cards here -->
-
             </div>
 
             <div class="project-info">
@@ -943,10 +1880,149 @@
             </div>
 
         </div>
+    </section> -->
+
+
+    <section class="team-section section" id="team">
+        <div class="container">
+
+            <!-- Section Heading -->
+            <div class="section-heading">
+                <span class="section-tag">THE CREATIVE MINDS</span>
+                <h2>Meet the Team</h2>
+                <p>
+                    The students who worked together to create Smart Learning Hub.
+                </p>
+            </div>
+
+            <div class="team-grid">
+
+                <!-- Team Leader -->
+                <div class="team-card leader-card">
+
+                    <div class="team-card-glow"></div>
+
+                    <div class="leader-badge">
+                        <span>👑</span> TEAM LEADER
+                    </div>
+
+                    <div class="avatar">AA</div>
+
+                    <h3>Abdul Ahad</h3>
+
+                    <div class="role">Project Leader</div>
+
+                    <div class="team-divider"></div>
+
+                    <p>
+                        Led the team, coordinated project activities and guided
+                        the development of Smart Learning Hub.
+                    </p>
+
+                </div>
+
+                <!-- Member 1 -->
+                <div class="team-card member-purple">
+
+                    <div class="avatar">AS</div>
+
+                    <h3>Arnav Srivastav</h3>
+
+                    <div class="role">TEAM MEMBER</div>
+
+                    <div class="team-divider"></div>
+
+                    <p>
+                        Contributed to the planning, research and development
+                        of the learning platform.
+                    </p>
+
+                </div>
+
+                <!-- Member 2 -->
+                <div class="team-card member-cyan">
+
+                    <div class="avatar">UM</div>
+
+                    <h3>Utkarsh Mishra</h3>
+
+                    <div class="role">TEAM MEMBER</div>
+
+                    <div class="team-divider"></div>
+
+                    <p>
+                        Helped prepare educational content and improve the
+                        student learning experience.
+                    </p>
+
+                </div>
+
+                <!-- Member 3 -->
+                <div class="team-card member-orange">
+
+                    <div class="avatar">AS</div>
+
+                    <h3>Aryan Pratap Singh</h3>
+
+                    <div class="role">TEAM MEMBER</div>
+
+                    <div class="team-divider"></div>
+
+                    <p>
+                        Assisted with creative ideas, testing and project
+                        presentation.
+                    </p>
+
+                </div>
+
+                <!-- Member 4 -->
+                <div class="team-card member-pink">
+
+                    <div class="avatar">AG</div>
+
+                    <h3>Anushka Gupta</h3>
+
+                    <div class="role">TEAM MEMBER</div>
+
+                    <div class="team-divider"></div>
+
+                    <p>
+                        Assisted with website design ideas, testing and project
+                        presentation.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- About Project -->
+            <div class="project-info">
+
+                <div class="project-icon">📚</div>
+
+                <div class="project-content">
+
+                    <span class="project-tag">OUR PROJECT</span>
+
+                    <h3>About Smart Learning Hub</h3>
+
+                    <p>
+                        Smart Learning Hub is an educational website designed
+                        to help students learn through quizzes, flashcards,
+                        daily facts and interactive activities. Our goal is
+                        to make learning simple, interesting and accessible.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
     </section>
 
+
     <!-- REVIEW SECTION -->
-    <section class="section" id="reviews">
+    <!-- <section class="section" id="reviews">
         <div class="container">
 
             <div class="section-heading">
@@ -955,8 +2031,6 @@
             </div>
 
             <div class="review-layout">
-
-                <!-- REVIEW FORM -->
                 <div class="review-form">
                     <h3>Write a Review</h3>
 
@@ -991,7 +2065,6 @@
                     </form>
                 </div>
 
-                <!-- DISPLAY REVIEWS -->
                 <div class="review-list">
                     <h3>What Visitors Say</h3>
 
@@ -1004,6 +2077,140 @@
                         <div class="empty-reviews">
                             Be the first to share your experience!
                         </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section> -->
+
+    <section class="section reviews-section" id="reviews">
+        <div class="container">
+
+            <!-- Section Heading -->
+            <div class="reviews-heading">
+                <span class="reviews-badge">
+                    <i class="fa-solid fa-comments"></i>
+                    Community Feedback
+                </span>
+
+                <h2>Share Your <span>Experience</span></h2>
+
+                <p>
+                    Your feedback helps us improve Smart Learning Hub
+                    and create a better learning experience for everyone.
+                </p>
+            </div>
+
+            <div class="review-layout">
+
+                <!-- Review Form -->
+                <div class="review-form">
+
+                    <div class="review-card-heading">
+                        <div class="review-heading-icon">
+                            <i class="fa-solid fa-pen-to-square"></i>
+                        </div>
+
+                        <div>
+                            <h3>Write a Review</h3>
+                            <p>Tell us about your experience</p>
+                        </div>
+                    </div>
+
+                    <form id="reviewForm">
+
+                        <div class="form-group">
+                            <label for="reviewName">Your Name</label>
+
+                            <input type="text" id="reviewName" placeholder="Enter your name" maxlength="50" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Your Rating</label>
+
+                            <div class="rating-box">
+
+                                <div class="star-rating" id="starRating">
+                                    <button type="button" data-value="1" aria-label="1 star">★</button>
+
+                                    <button type="button" data-value="2" aria-label="2 stars">★</button>
+
+                                    <button type="button" data-value="3" aria-label="3 stars">★</button>
+
+                                    <button type="button" data-value="4" aria-label="4 stars">★</button>
+
+                                    <button type="button" data-value="5" aria-label="5 stars">★</button>
+                                </div>
+
+                                <small>Select your rating</small>
+
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reviewMessage">Your Review</label>
+
+                            <textarea id="reviewMessage" placeholder="Tell us what you think about our website..."
+                                maxlength="500" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Submit Review
+                        </button>
+
+                    </form>
+                </div>
+
+                <!-- Visitor Reviews -->
+                <div class="review-list">
+
+                    <div class="review-card-heading">
+
+                        <div class="review-heading-icon cyan-icon">
+                            <i class="fa-solid fa-message"></i>
+                        </div>
+
+                        <div>
+                            <h3>What Visitors Say</h3>
+                            <p>Experiences from our community</p>
+                        </div>
+
+                    </div>
+
+                    <!-- Rating Summary -->
+                    <div class="rating-summary">
+
+                        <div class="rating-summary-icon">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="rating-summary-info">
+                            <strong id="averageRating">0.0 ★</strong>
+                            <p id="totalReviews">No reviews yet</p>
+                        </div>
+
+                    </div>
+
+                    <!-- Dynamic Reviews -->
+                    <div id="reviewsContainer">
+
+                        <div class="empty-reviews">
+
+                            <div class="empty-review-icon">
+                                <i class="fa-regular fa-comment-dots"></i>
+                            </div>
+
+                            <h4>No Reviews Yet</h4>
+
+                            <p>
+                                Be the first to share your experience!
+                            </p>
+
+                        </div>
+
                     </div>
 
                 </div>
