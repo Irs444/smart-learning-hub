@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="games.css">
   <link rel="stylesheet" href="puzzle.css">
   <link rel="stylesheet" href="drawing.css">
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="study.css">
 </head>
 
 <body>
@@ -1404,6 +1406,250 @@
       </section>
 
 
+      <!-- Virtual Science Lab -->
+      <!-- <section class="section" id="virtualScienceLab">
+        <div class="container">
+          <div class="section-heading">
+            <span class="lab-eyebrow">INTERACTIVE LEARNING</span>
+            <h2>Virtual Science Lab</h2>
+            <p>Explore, experiment and discover science.</p>
+          </div>
+
+          <div class="lab-filters">
+            <button class="lab-filter active" data-category="All">All</button>
+            <button class="lab-filter" data-category="Physics">Physics</button>
+            <button class="lab-filter" data-category="Chemistry">Chemistry</button>
+            <button class="lab-filter" data-category="Biology">Biology</button>
+          </div>
+
+          <div class="lab-grid" id="labGrid"></div>
+
+          <div class="lab-workspace" id="labWorkspace" hidden>
+            <div class="lab-workspace-header">
+              <div>
+                <span class="lab-eyebrow" id="labCategory"></span>
+                <h2 id="labTitle"></h2>
+              </div>
+
+              <button class="lab-close" id="closeLab">✕</button>
+            </div>
+
+            <div class="lab-stage" id="labStage"></div>
+
+            <div class="lab-instructions">
+              <h3>📋 Instructions</h3>
+              <p id="labInstruction"></p>
+            </div>
+
+            <div class="lab-controls" id="labControls"></div>
+
+            <div class="lab-actions">
+              <button class="lab-run" id="runExperiment">
+                ▶ Run Experiment
+              </button>
+
+              <button class="lab-reset" id="resetExperiment">
+                ↻ Reset
+              </button>
+            </div>
+
+            <div class="lab-result" id="labResult" hidden>
+              <h3>🔬 Observation</h3>
+              <p id="labObservation"></p>
+
+              <h3>💡 Scientific Explanation</h3>
+              <p id="labExplanation"></p>
+
+              <button class="lab-run" id="completeExperiment">
+                ✓ Complete Experiment
+              </button>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+
+      <!-- Study Planner -->
+      <section class="section" id="studyPlanner">
+        <div class="container">
+
+          <div class="section-heading">
+            <span class="planner-eyebrow">STUDY ORGANIZER</span>
+            <h2>Study Planner</h2>
+            <p>Plan your studies, build habits and achieve your goals.</p>
+          </div>
+
+          <!-- Planner Dashboard -->
+          <div class="planner-stats">
+
+            <div class="planner-stat">
+              <span>📋</span>
+              <div>
+                <h3 id="plannerTotal">0</h3>
+                <p>Total Tasks</p>
+              </div>
+            </div>
+
+            <div class="planner-stat">
+              <span>✅</span>
+              <div>
+                <h3 id="plannerCompleted">0</h3>
+                <p>Completed</p>
+              </div>
+            </div>
+
+            <div class="planner-stat">
+              <span>⏳</span>
+              <div>
+                <h3 id="plannerPending">0</h3>
+                <p>Pending</p>
+              </div>
+            </div>
+
+            <div class="planner-stat">
+              <span>⏱️</span>
+              <div>
+                <h3 id="plannerHours">0 min</h3>
+                <p>Planned Study Time</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Progress -->
+          <div class="planner-progress-card">
+
+            <div class="planner-progress-heading">
+              <h3>🎯 Study Progress</h3>
+              <strong id="plannerPercentage">0%</strong>
+            </div>
+
+            <div class="planner-progress-track">
+              <div id="plannerProgressBar"></div>
+            </div>
+
+          </div>
+
+          <!-- Add Study Task -->
+          <div class="planner-form-card">
+
+            <h3>➕ Add Study Task</h3>
+
+            <form id="plannerForm">
+
+              <div class="planner-form-grid">
+
+                <div class="planner-field">
+                  <label for="plannerTitle">Task Name</label>
+                  <input type="text" id="plannerTitle" placeholder="e.g. Revise Algebra" maxlength="100" required>
+                </div>
+
+                <div class="planner-field">
+                  <label for="plannerSubject">Subject</label>
+
+                  <select id="plannerSubject" required>
+                    <option value="">Select Subject</option>
+                    <option>Mathematics</option>
+                    <option>Science</option>
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>Computer</option>
+                    <option>Social Science</option>
+                    <option>General Knowledge</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+
+                <div class="planner-field">
+                  <label for="plannerDate">Study Date</label>
+                  <input type="date" id="plannerDate" required>
+                </div>
+
+                <div class="planner-field">
+                  <label for="plannerDuration">Duration</label>
+
+                  <select id="plannerDuration" required>
+                    <option value="15">15 Minutes</option>
+                    <option value="30" selected>30 Minutes</option>
+                    <option value="45">45 Minutes</option>
+                    <option value="60">1 Hour</option>
+                    <option value="90">1.5 Hours</option>
+                    <option value="120">2 Hours</option>
+                  </select>
+                </div>
+
+                <div class="planner-field">
+                  <label for="plannerPriority">Priority</label>
+
+                  <select id="plannerPriority" required>
+                    <option value="High">High</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="Low">Low</option>
+                  </select>
+                </div>
+
+                <div class="planner-field">
+                  <label for="plannerTime">Study Time</label>
+                  <input type="time" id="plannerTime" required>
+                </div>
+
+              </div>
+
+              <div class="planner-field">
+                <label for="plannerNotes">Notes (Optional)</label>
+
+                <textarea id="plannerNotes" rows="3" maxlength="500"
+                  placeholder="Add study instructions or notes..."></textarea>
+              </div>
+
+              <div class="planner-form-actions">
+                <button type="submit" class="planner-primary" id="savePlannerTask">
+                  + Add Study Task
+                </button>
+
+                <button type="button" class="planner-secondary" id="cancelPlannerEdit" hidden>
+                  Cancel Edit
+                </button>
+              </div>
+
+            </form>
+
+          </div>
+
+          <!-- Task Schedule -->
+          <div class="planner-schedule">
+
+            <div class="planner-schedule-header">
+              <h3>📚 Study Schedule</h3>
+
+              <select id="plannerView">
+                <option value="all">All Dates</option>
+                <option value="today">Today</option>
+                <option value="week">Next 7 Days</option>
+              </select>
+            </div>
+
+            <div class="planner-filters">
+              <button class="planner-filter active" data-filter="all">
+                All Tasks
+              </button>
+
+              <button class="planner-filter" data-filter="pending">
+                Pending
+              </button>
+
+              <button class="planner-filter" data-filter="completed">
+                Completed
+              </button>
+            </div>
+
+            <div id="plannerTaskList" class="planner-task-list"></div>
+
+          </div>
+
+        </div>
+      </section>
+
       <!-- ================= MOTIVATION SECTION ================= -->
       <!-- <section class="motivation-section section">
         <div class="container">
@@ -1513,6 +1759,8 @@
             <a href="#facts">Daily Facts</a>
             <a href="#progress">My Progress</a>
             <a href="#jigsawPuzzle">Jigsaw Puzzle</a>
+            <!-- <a href="#virtualScienceLab"> Virtual Science Lab</a> -->
+            <a href="#studyPlanner"> Study Planner</a>
           </div>
         </div>
 
@@ -1538,7 +1786,8 @@
   <script src="games.js"></script>
   <script src="puzzle.js"></script>
   <script src="drawing.js"></script>
-
+  <script src="lab.js"></script>
+  <script src="study.js"></script>
 
 </body>
 
