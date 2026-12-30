@@ -1,9 +1,8 @@
-
 /* ============================
    CREATIVE WHITEBOARD
 ============================ */
 
-.whiteboard-section {
+/* .whiteboard-section {
     background:
         radial-gradient(circle at 10% 20%, rgba(118,85,245,.14), transparent 35%),
         radial-gradient(circle at 90% 80%, rgba(56,217,245,.10), transparent 35%),
@@ -185,4 +184,200 @@
     .whiteboard-footer {
         flex-direction: column;
     }
+} */
+
+
+
+/* CROSSWORD CHALLENGE */
+
+.cw-game {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 30px;
+  border-radius: 24px;
+  background: linear-gradient(
+    135deg,
+    #211c45,
+    #141522
+  );
+  color: #fff;
+  border: 1px solid rgba(155, 130, 255, 0.3);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.cw-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#cwCategory,
+#cwScore {
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+#cwCategory {
+  background: #6558e8;
+}
+
+#cwScore {
+  background: rgba(23, 184, 144, 0.18);
+  color: #48e8bb;
+}
+
+.cw-progress {
+  height: 8px;
+  background: #38334f;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 22px 0 12px;
+}
+
+#cwProgressBar {
+  height: 100%;
+  background: linear-gradient(90deg, #6558e8, #17b890);
+  transition: width 0.3s ease;
+}
+
+#cwCounter {
+  color: #c5bfff;
+  font-size: 14px;
+}
+
+#cwClue {
+  font-size: clamp(20px, 3vw, 28px);
+  line-height: 1.5;
+  margin: 20px 0;
+}
+
+.cw-letters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 25px 0;
+}
+
+.cw-letter {
+  width: 45px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #30294e;
+  border: 2px solid #7767dc;
+  border-radius: 9px;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.cw-letter.correct {
+  background: #17b890;
+  border-color: #17b890;
+}
+
+.cw-keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+  max-width: 620px;
+  margin: 20px auto;
+}
+
+.cw-keyboard button {
+  width: 44px;
+  height: 46px;
+  border: 1px solid #625792;
+  border-radius: 8px;
+  background: #393052;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.cw-keyboard button:active {
+  background: #6558e8;
+  transform: scale(0.95);
+}
+
+.cw-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.cw-actions button,
+.cw-restart {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  color: white;
+}
+
+#cwHint {
+  background: #51466f;
+}
+
+#cwCheck {
+  background: #6558e8;
+}
+
+#cwNext,
+.cw-restart {
+  background: #17b890;
+}
+
+.cw-actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.cw-feedback {
+  min-height: 25px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.cw-result {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.cw-result h2 {
+  font-size: 36px;
+  color: #48e8bb;
+}
+
+@media (max-width: 600px) {
+  .cw-game {
+    padding: 18px;
+  }
+
+  .cw-letter {
+    width: 34px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  .cw-keyboard button {
+    width: 34px;
+    height: 40px;
+  }
+
+  .cw-actions button {
+    flex: 1;
+  }
 }
